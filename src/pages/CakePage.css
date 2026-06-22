@@ -1,0 +1,136 @@
+.cake-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #09071f,
+    #17103f,
+    #24185e,
+    #321f74
+  );
+
+  color: rgb(253, 247, 251);
+  overflow: hidden;
+}
+
+/* TITLE */
+
+.cake-title {
+  background: linear-gradient(90deg,#ff4fd8,#00f7ff);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+/* CAKE IMAGE */
+
+.cake-scene {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.cake-image {
+  width: 420px;
+  max-width: 90%;
+
+  border-radius: 25px;
+
+  box-shadow:
+    0 0 20px #ff4dff,
+    0 0 40px #00ffff,
+    0 0 80px rgba(255,0,255,0.4);
+
+  transition: 0.4s ease;
+}
+
+.cake-image:hover {
+  transform: scale(1.05);
+}
+
+/* TEXT */
+
+.blow-instruction {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  margin-bottom: 25px;
+
+  text-shadow:
+    0 0 10px #00ffff;
+}
+
+/* BUTTON */
+
+.blow-button {
+  background: linear-gradient(
+    135deg,
+    #ff4dff,
+    #00ffff
+  );
+
+  border: none;
+  color: white;
+
+  padding: 18px 50px;
+
+  border-radius: 50px;
+
+  font-size: 1.2rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  box-shadow:
+    0 0 20px #ff4dff,
+    0 0 40px #00ffff;
+}
+
+.blow-button:hover {
+  transform: translateY(-5px) scale(1.05);
+
+  box-shadow:
+    0 0 35px #ff4dff,
+    0 0 60px #00ffff;
+}
+
+/* AFTER BLOWING */
+
+.blown-message {
+  margin-top: 30px;
+}
+
+.celebration {
+  font-size: 2rem;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .cake-title {
+    font-size: 2.5rem;
+  }
+
+  .blow-instruction {
+    font-size: 1rem;
+  }
+
+  .blow-button {
+    width: 90%;
+  }
+
+  .cake-image {
+    width: 300px;
+  }
+}
